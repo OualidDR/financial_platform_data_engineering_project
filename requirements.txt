@@ -1,0 +1,9 @@
+Package            Version
+------------------ ---------
+certifi            2026.5.20
+charset-normalizer 3.4.7
+idna               3.18
+kafka-python       3.0.0
+pip                24.0
+requests           2.34.2
+urllib3            2.7.0
